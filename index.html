@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Painel de Disponibilidade — Duaco Empreendimentos</title>
+<meta name="claude:search" content="Painel de disponibilidade de unidades de quatro empreendimentos imobiliários. Mostra cards com percentual vendido, barras segmentadas por status e detalhamento das unidades bloqueadas por motivo, além de um consolidado geral.">
 <style>
   :root{
     --vendida:#2563eb; --disponivel:#16a34a; --reservada:#d97706;
@@ -137,20 +138,20 @@
 <script>
 const C = {vendida:'#2563eb',disponivel:'#16a34a',reservada:'#d97706',bloqueada:'#6b7280',processo:'#7c3aed'};
 const EMP = [
-  {nome:'Residencial Atacama', vendida:55, disponivel:23, bloqueada:17, reservada:5, processo:0},
-  {nome:'Residencial Jardins', vendida:58, disponivel:40, bloqueada:40, reservada:10, processo:0},
-  {nome:'Residencial Park do Bambu III', vendida:181, disponivel:95, bloqueada:3, reservada:4, processo:0},
-  {nome:'Residencial Renascence II', vendida:75, disponivel:86, bloqueada:34, reservada:10, processo:0},
+  {nome:'Residencial Atacama', vendida:57, disponivel:25, bloqueada:14, reservada:4, processo:0},
+  {nome:'Residencial Jardins', vendida:65, disponivel:42, bloqueada:40, reservada:1, processo:0},
+  {nome:'Residencial Park do Bambu III', vendida:186, disponivel:92, bloqueada:3, reservada:2, processo:0},
+  {nome:'Residencial Renascence II', vendida:80, disponivel:80, bloqueada:36, reservada:9, processo:0},
 ];
 const BLOQ = [
-  {nome:'Residencial Atacama', contabilizadas:17, motivos:[{tag:'SIENGE',label:'Administrada pelo SIENGE',n:17}], permuta:0},
+  {nome:'Residencial Atacama', contabilizadas:14, motivos:[{tag:'SIENGE',label:'Administrada pelo SIENGE',n:14}], permuta:0},
   {nome:'Residencial Jardins', contabilizadas:40, motivos:[{tag:'GARANTIA',label:'Garantia',n:40}], permuta:18},
   {nome:'Residencial Park do Bambu III', contabilizadas:3, motivos:[{tag:'INTERNO',label:'Interno',n:3}], permuta:0},
-  {nome:'Residencial Renascence II', contabilizadas:34, motivos:[{tag:'INTERNO',label:'Interno',n:32},{tag:'ENCAIXAR',label:'Encaixar',n:2}], permuta:41},
+  {nome:'Residencial Renascence II', contabilizadas:36, motivos:[{tag:'INTERNO',label:'Interno',n:34},{tag:'ENCAIXAR',label:'Encaixar',n:2}], permuta:41},
 ];
 
 // Carimbo FIXO do momento real da coleta/publicação (NÃO usar new Date()).
-const ATUALIZADO_EM = "23/10/2026 11:43";
+const ATUALIZADO_EM = "17/12/2026 13:14";
 document.getElementById('updatedAt').textContent = ATUALIZADO_EM;
 
 function total(e){return e.vendida+e.disponivel+e.bloqueada+e.reservada+e.processo;}

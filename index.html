@@ -141,7 +141,7 @@ const EMP = [
   {nome:'Residencial Atacama', vendida:57, disponivel:25, bloqueada:14, reservada:4, processo:0},
   {nome:'Residencial Jardins', vendida:65, disponivel:42, bloqueada:40, reservada:1, processo:0},
   {nome:'Residencial Park do Bambu III', vendida:186, disponivel:92, bloqueada:3, reservada:2, processo:0},
-  {nome:'Residencial Renascence II', vendida:80, disponivel:75, bloqueada:36, reservada:14, processo:0},
+  {nome:'Residencial Renascence II', vendida:80, disponivel:74, bloqueada:36, reservada:15, processo:0},
 ];
 const BLOQ = [
   {nome:'Residencial Atacama', contabilizadas:14, motivos:[{tag:'SIENGE',label:'Administrada pelo SIENGE',n:14}], permuta:0},
@@ -151,7 +151,7 @@ const BLOQ = [
 ];
 
 // Carimbo FIXO do momento real da coleta/publicação (NÃO usar new Date()).
-const ATUALIZADO_EM = "22/12/2026 15:23";
+const ATUALIZADO_EM = "24/12/2026 10:28";
 document.getElementById('updatedAt').textContent = ATUALIZADO_EM;
 
 function total(e){return e.vendida+e.disponivel+e.bloqueada+e.reservada+e.processo;}
